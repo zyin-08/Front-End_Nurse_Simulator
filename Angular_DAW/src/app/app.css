@@ -1,0 +1,10 @@
+:host {
+  display: block;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+nav a {
+  color: #1a6e8e;
+  font-weight: bold;
+}

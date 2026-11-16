@@ -1,3 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+
+h1 { font-size: 2rem; font-weight: bold; margin-bottom: 10px; }
+h2 { font-size: 1.4rem; font-weight: bold; margin: 10px 0; }
+button { background: #1a6e8e; color: white; padding: 6px 12px; border-radius: 6px; cursor: pointer; }
+input { border: 1px solid #999; padding: 4px; border-radius: 4px; }
